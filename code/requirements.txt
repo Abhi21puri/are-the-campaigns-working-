@@ -1,0 +1,2 @@
+# Python 3.11 or later with the bundled SQLite module.
+# The runtime uses the Python standard library. No third-party packages are required.

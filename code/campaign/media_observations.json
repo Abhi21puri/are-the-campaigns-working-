@@ -1,0 +1,690 @@
+[
+  {
+    "asset": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "window_ms": null,
+    "tags": [
+      "other_store_address",
+      "amul_storefront",
+      "amul_top76_safe"
+    ],
+    "observation": "The address below 81% of the image height names Waluj Mahanagar, Sambhajinagar. The top 76% retains the store and removes the address line.",
+    "timestamp_ms": null,
+    "sha256": "2ac05aa5357c7cbc24c51e39e489ca95f87fa4299b39242773f5fce6fa94cf84"
+  },
+  {
+    "asset": "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "window_ms": null,
+    "tags": [
+      "parbhani_storefront",
+      "amul_storefront"
+    ],
+    "observation": "The address below the location pin names Parbhani.",
+    "timestamp_ms": null,
+    "sha256": "9c4da10e0beca1b0b9a2e599e97571a2522e463030147905b445d904bdb1e0ec"
+  },
+  {
+    "asset": "media/apple/android-trade-in-1059952120380116.jpg",
+    "window_ms": null,
+    "tags": [
+      "dark_iphone"
+    ],
+    "observation": "Front and back of a dark phone on white.",
+    "timestamp_ms": null,
+    "sha256": "f0e7995f3fa212d1dbe2885fc8222d190445a6b52516460651399e0acfb32705"
+  },
+  {
+    "asset": "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "window_ms": null,
+    "tags": [
+      "silver_iphone"
+    ],
+    "observation": "Front and back of a light silver phone on white.",
+    "timestamp_ms": null,
+    "sha256": "dfa18a3ed786bd348178ee9d297675d1d49fd56f2c39fdc5e79dc8c2d9e87291"
+  },
+  {
+    "asset": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "window_ms": null,
+    "tags": [
+      "bose_open_ear"
+    ],
+    "observation": "Bose Sport Open Earbuds text and blue open-ear product on the ear.",
+    "timestamp_ms": null,
+    "sha256": "f0a4bc247d0af219b41aa76311d3e308f0666a8fb0b948a66885bd867a777cd6"
+  },
+  {
+    "asset": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "window_ms": null,
+    "tags": [
+      "one_oolong_cup"
+    ],
+    "observation": "One served cocoa-topped cup bearing the Da Hong Pao label and an ingredient inset.",
+    "timestamp_ms": null,
+    "sha256": "951577ec4a09c80896815c7ecc31426eec6dad24ec2edc789a2f4c88dbdb4578"
+  },
+  {
+    "asset": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "window_ms": null,
+    "tags": [
+      "two_matcha_drinks"
+    ],
+    "observation": "Two served matcha presentations, including a green-topped cup.",
+    "timestamp_ms": null,
+    "sha256": "bc48b62056e162a1f0544210309bbb1f4ee10de0aa98268d96493ab2a8e10dac"
+  },
+  {
+    "asset": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg",
+    "window_ms": null,
+    "tags": [
+      "multiple_case_colours"
+    ],
+    "observation": "Gallery cover fans out several case colours.",
+    "timestamp_ms": null,
+    "sha256": "84641d7970479c13e695d05abef4b0bb6d8c64a00998f6b15059df7952253009"
+  },
+  {
+    "asset": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg",
+    "window_ms": null,
+    "tags": [],
+    "observation": "Two blue and black case angles.",
+    "timestamp_ms": null,
+    "sha256": "0d227245fcc86225e28241b211894a9f5a5676819dad57b005e7756cc2893983"
+  },
+  {
+    "asset": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "window_ms": null,
+    "tags": [
+      "red_case_in_hand"
+    ],
+    "observation": "A hand holds the dark-red case with the camera cutout visible.",
+    "timestamp_ms": null,
+    "sha256": "05e4be2f1dbec68878f5411224639ada6a65303067f853fdf3c183b93ec07953"
+  },
+  {
+    "asset": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg",
+    "window_ms": null,
+    "tags": [],
+    "observation": "Camera surround macro.",
+    "timestamp_ms": null,
+    "sha256": "f5ee817aff5b5f85ed1ec9e50216cd99e9d1e5ef70a92f80224cd283325d1f22"
+  },
+  {
+    "asset": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg",
+    "window_ms": null,
+    "tags": [],
+    "observation": "Camera-control construction callout.",
+    "timestamp_ms": null,
+    "sha256": "9414d653e524076b956c1c3d8d7ae76eb603e9555f6ec33fefab3b640895a415"
+  },
+  {
+    "asset": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg",
+    "window_ms": null,
+    "tags": [],
+    "observation": "Dark case carried in one hand.",
+    "timestamp_ms": null,
+    "sha256": "884ef45ff76ae0fbcfbc14214a35d04346f57c4d3525d8c43cc3f8cf1177f47f"
+  },
+  {
+    "asset": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg",
+    "window_ms": null,
+    "tags": [],
+    "observation": "Accessories and several case colours.",
+    "timestamp_ms": null,
+    "sha256": "7999716b2a3f99e5164a14b123ecd51f92bcbd6ee43fb1a3d0a50b5bf7928cb3"
+  },
+  {
+    "asset": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "window_ms": null,
+    "tags": [],
+    "observation": "Three cases on a red table.",
+    "timestamp_ms": null,
+    "sha256": "ed3d55f6e5c9ea4656bbd0a4962a2d7398817a4ec9e5b9f5407b3eb97405ef52"
+  },
+  {
+    "asset": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "window_ms": null,
+    "tags": [
+      "battle_royale"
+    ],
+    "observation": "Battle Royale introduction graphic.",
+    "timestamp_ms": null,
+    "sha256": "e800580c8f71544240a20d229a49fc1e23c3746bc4bad96c4450549f72e0906f"
+  },
+  {
+    "asset": "media/draftkings/football-season-app-1321092556798997.jpg",
+    "window_ms": null,
+    "tags": [
+      "football_season"
+    ],
+    "observation": "NFL and DraftKings logos beside a fantasy football lineup.",
+    "timestamp_ms": null,
+    "sha256": "93190b1a7435793a009ea549e5861dd38d7b35e0797f9ff82e76d9b57576cbd1"
+  },
+  {
+    "asset": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "window_ms": null,
+    "tags": [
+      "flipkart_apparel"
+    ],
+    "observation": "Black polo on a model.",
+    "timestamp_ms": null,
+    "sha256": "cc7fbf414be9686ee6f6a51276213423eaaecf140a49e4e2444ab51e493e1b46"
+  },
+  {
+    "asset": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "window_ms": null,
+    "tags": [
+      "anchoring_headline"
+    ],
+    "observation": "Anchoring furniture keeps homes safer appears above the family scene.",
+    "timestamp_ms": null,
+    "sha256": "18910fcb79c79eca313bab5e580bede1938df2591dd472538624b541a3bcfc86"
+  },
+  {
+    "asset": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "window_ms": null,
+    "tags": [
+      "tilted_dresser"
+    ],
+    "observation": "A tilted dresser with multiple drawers open.",
+    "timestamp_ms": null,
+    "sha256": "555558fb98409d134305b82e0a97e9c6b32d1a08da4d2c454493972ef3d4e929"
+  },
+  {
+    "asset": "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "window_ms": null,
+    "tags": [
+      "linkedin_sandbox_art"
+    ],
+    "observation": "Cut the bullspend artwork with a man on a chair.",
+    "timestamp_ms": null,
+    "sha256": "a2487de8a1e335f3be547e45f1481804f8bc7f77a7b70be5c4aa6a3ab4f9a376"
+  },
+  {
+    "asset": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "window_ms": null,
+    "tags": [
+      "linkedin_views_art"
+    ],
+    "observation": "Cut the bullspend artwork with a woman at a desk.",
+    "timestamp_ms": null,
+    "sha256": "92e01a8abb7320e4d6b83290a9a3ab34dc833a8659e0e5aa9bd7739dde492268"
+  },
+  {
+    "asset": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "window_ms": null,
+    "tags": [
+      "white_nike"
+    ],
+    "observation": "White upper and dark contrasting Swoosh.",
+    "timestamp_ms": null,
+    "sha256": "c1a24b1e5c84ac351dd72523cd33c556bc1c53755c5777cd244c6b90b0cf2643"
+  },
+  {
+    "asset": "media/nike/air-monarch-work-3422506447952881.jpg",
+    "window_ms": null,
+    "tags": [
+      "black_nike"
+    ],
+    "observation": "Black upper, dark Swoosh and black sole.",
+    "timestamp_ms": null,
+    "sha256": "5b6f431ec2dc8feee49f76090b09d0d652b156dadb906102678a76a5aebbaf4b"
+  },
+  {
+    "asset": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "window_ms": null,
+    "tags": [
+      "nvidia_build"
+    ],
+    "observation": "Person works on DGX hardware in a rack.",
+    "timestamp_ms": null,
+    "sha256": "4dca61a27eee7e046b4b507105a08c7e6799be52fab2d8199526250cea228891"
+  },
+  {
+    "asset": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "window_ms": null,
+    "tags": [
+      "nvidia_sizing"
+    ],
+    "observation": "Rows of server racks with no person in the aisle.",
+    "timestamp_ms": null,
+    "sha256": "6caf158879b1636c06a7a09665b487bc46880665ec43348208c4edf8c6ed411b"
+  },
+  {
+    "asset": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "window_ms": null,
+    "tags": [
+      "postman_finserv"
+    ],
+    "observation": "Inset guide cover says For Financial Services.",
+    "timestamp_ms": null,
+    "sha256": "6ebe1c340744153d76f7b3c8d9a82fbbe4f24ec6645b6c19e44430104c2c7a24"
+  },
+  {
+    "asset": "media/postman/api-platform-guide-908447204974668.jpg",
+    "window_ms": null,
+    "tags": [
+      "postman_general"
+    ],
+    "observation": "Inset guide cover uses the general edition without the Financial Services line.",
+    "timestamp_ms": null,
+    "sha256": "662b7620fa7162aa9448c4ef9bd165ee6b99edd7f7bae5715f85ce963925a6dc"
+  },
+  {
+    "asset": "media/puma/app-early-access-1829335934289583.jpg",
+    "window_ms": null,
+    "tags": [
+      "puma_early_access"
+    ],
+    "observation": "Two models in red and dark Puma outfits.",
+    "timestamp_ms": null,
+    "sha256": "c926cfa439764c5913253a374d8002cf8c819f0d08738139107c6aabb9858c55"
+  },
+  {
+    "asset": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "window_ms": null,
+    "tags": [
+      "puma_app_browse"
+    ],
+    "observation": "A Puma wearer holds a phone in a purple-lit studio.",
+    "timestamp_ms": null,
+    "sha256": "b277ccf313c8c81b782781f03ace008b55ac56a9fc0bdd637f546ffddf7272ef"
+  },
+  {
+    "asset": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "window_ms": null,
+    "tags": [
+      "ramp_cost_ownership"
+    ],
+    "observation": "Artwork says spend by team, project or key where available.",
+    "timestamp_ms": null,
+    "sha256": "f8e86ffa7faf2ddccf268ec497521a7b6d40e9245ce1b2f4d88befaac126c79d"
+  },
+  {
+    "asset": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "window_ms": null,
+    "tags": [
+      "ramp_provider_model"
+    ],
+    "observation": "Artwork explicitly says trace changes by provider and model.",
+    "timestamp_ms": null,
+    "sha256": "a4d3551494c54f0db28d09441429f55cd8dd47d4da786a878d9c89125c7fbd53"
+  },
+  {
+    "asset": "media/renault/discover-kangoo-28046608111677272.jpg",
+    "window_ms": null,
+    "tags": [
+      "kangoo_generic"
+    ],
+    "observation": "Artwork is titled Renault Kangoo Van.",
+    "timestamp_ms": null,
+    "sha256": "fe24acda3831e505153c723d89e9e56fa6adddc9e090254ba65a2d2d8404466b"
+  },
+  {
+    "asset": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+    "window_ms": null,
+    "tags": [
+      "kangoo_electric"
+    ],
+    "observation": "Artwork is titled Renault Kangoo E-Tech Electric.",
+    "timestamp_ms": null,
+    "sha256": "5f5dc21e8c6925dad8cd04a84ce4e2d41fc129476507396210f61b27bc8a14ae"
+  },
+  {
+    "asset": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "window_ms": null,
+    "tags": [
+      "airpods_max"
+    ],
+    "observation": "AirPods Max 2 heading above the headphones.",
+    "timestamp_ms": null,
+    "sha256": "a2df500572ea8c0ce9c336acfbc6d9ef93f4d2ad3a80897f7fb1cb822d1217c3"
+  },
+  {
+    "asset": "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "window_ms": null,
+    "tags": [
+      "apple_watch"
+    ],
+    "observation": "Close-up of Apple Watch Series 12 and its sensors.",
+    "timestamp_ms": null,
+    "sha256": "ed212e2f50c41f0e578bb2216f518f11baaf5faa44a54157422d616297410221"
+  },
+  {
+    "asset": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "window_ms": [
+      4900,
+      10500
+    ],
+    "tags": [
+      "meal_table"
+    ],
+    "observation": "6.0 s shows the family around the shared food table.",
+    "timestamp_ms": 5964,
+    "sha256": "c021e5978c8fe6187f158eaabfed8836b9d3366dcaeb6012b95a94f7592bf8ce"
+  },
+  {
+    "asset": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "window_ms": [
+      4900,
+      10500
+    ],
+    "tags": [
+      "solo_kitchen"
+    ],
+    "observation": "7.0 s shows the presenter alone with a mug at the kitchen counter.",
+    "timestamp_ms": 7049,
+    "sha256": "8f8286d80b648766fcab7d8ff07627f511356f1cd05ffc18fbbdb550243bf95d"
+  },
+  {
+    "asset": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "window_ms": [
+      1700,
+      5400
+    ],
+    "tags": [
+      "same_phones_unpriced"
+    ],
+    "observation": "2.433 s shows Same phones. New plan. without a price in the served window.",
+    "timestamp_ms": 2433,
+    "sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0"
+  },
+  {
+    "asset": "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "window_ms": [
+      7200,
+      11600
+    ],
+    "tags": [
+      "four_line_price"
+    ],
+    "observation": "8.900 s shows USD 25 per month per line and the four-line qualifier.",
+    "timestamp_ms": 8900,
+    "sha256": "ec49adf55a0bb8fd3909f1a644a63b9ef5e7ff88ba9f06535c49ca80f28147a0"
+  },
+  {
+    "asset": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "window_ms": null,
+    "tags": [
+      "country_home_play"
+    ],
+    "observation": "5.720 s shows play at the Country Home house, with the playset packaging later.",
+    "timestamp_ms": 5720,
+    "sha256": "24dcb1dc7c3a13ee9bc232efc0e5181a6590c9436124182ac2cc628a6a5a3317"
+  },
+  {
+    "asset": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "window_ms": null,
+    "tags": [
+      "cozy_cottage_play"
+    ],
+    "observation": "2.870 s shows a child playing with the red-roof Cozy Cottage, with matching packaging later.",
+    "timestamp_ms": 2870,
+    "sha256": "ec83bda8a98502fabaaee871c05d1130a55c3dd1cadb47668f8a8b4f521ff1b3"
+  },
+  {
+    "asset": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "window_ms": null,
+    "tags": [
+      "bose_quietcomfort"
+    ],
+    "observation": "2.500 s shows the light-blue over-ear headphones after the Coastal Collection title.",
+    "timestamp_ms": 2500,
+    "sha256": "8cb7d7203b3bbdac35a47a4a9ddc0f239b4279b04f3c8df212de08aea75f4108"
+  },
+  {
+    "asset": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "window_ms": [
+      0,
+      6059
+    ],
+    "tags": [
+      "postal_booth"
+    ],
+    "observation": "2.320 s shows the Postal Service sign above the presenter and the purple free-gift board.",
+    "timestamp_ms": 2320,
+    "sha256": "e47e8774b9d1cbdabbbac1aae158265b39e4bcfcf1b9834c13ca4d5617160b8f"
+  },
+  {
+    "asset": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "window_ms": [
+      0,
+      10005
+    ],
+    "tags": [
+      "graphic_gift"
+    ],
+    "observation": "0.320 s shows the gift promise and the Search Cadbury Secret Santa line on the purple graphic.",
+    "timestamp_ms": 320,
+    "sha256": "0f208dc3891e03ea92f3716ff3e1435044383fc7f8a93c04929cf004a8ba8824"
+  },
+  {
+    "asset": "media/cursor/demo-first-review-1533986461599660.mp4",
+    "window_ms": [
+      0,
+      3000
+    ],
+    "tags": [
+      "open_laptop"
+    ],
+    "observation": "0.584 s shows the presenter behind an open laptop.",
+    "timestamp_ms": 584,
+    "sha256": "10992cfb1827925cf34289d6e01a79e6822657451ac396ec366e75e441a21367"
+  },
+  {
+    "asset": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "window_ms": [
+      0,
+      2900
+    ],
+    "tags": [
+      "green_sweater_discussion"
+    ],
+    "observation": "1.126 s shows the green-sweater discussion without a laptop in frame.",
+    "timestamp_ms": 1126,
+    "sha256": "a450e4b6986e41abbc189f42bc1f6349a63299963027c97182cbab11582fe971"
+  },
+  {
+    "asset": "media/github/automate-release-notes-1123269653856922.mp4",
+    "window_ms": [
+      2700,
+      6200
+    ],
+    "tags": [
+      "setup_dialog"
+    ],
+    "observation": "4.033 s shows the New automation dialog with recurring trigger fields.",
+    "timestamp_ms": 4033,
+    "sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0"
+  },
+  {
+    "asset": "media/github/automate-release-notes-1123269653856922.mp4",
+    "window_ms": [
+      8700,
+      11600
+    ],
+    "tags": [
+      "generated_highlights"
+    ],
+    "observation": "11.167 s shows the generated release notes draft with its Highlights section.",
+    "timestamp_ms": 11167,
+    "sha256": "5e0c05a82654b7e849ee608daa722e14d84a08e5d118cfaf3e4f3580008ce6d0"
+  },
+  {
+    "asset": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "window_ms": [
+      0,
+      3100
+    ],
+    "tags": [
+      "commuter_holds_bar"
+    ],
+    "observation": "0.626 s shows the train rider holding the bar in its wrapper.",
+    "timestamp_ms": 626,
+    "sha256": "116610e31f2f5d22c3b6e6781e068460926638439a6e620c106fab9414bb4299"
+  },
+  {
+    "asset": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "window_ms": [
+      0,
+      3100
+    ],
+    "tags": [
+      "legible_salted_caramel"
+    ],
+    "observation": "0.626 s shows the isolated wrapper with Salted Caramel Creme readable.",
+    "timestamp_ms": 626,
+    "sha256": "c73eeb90b9393caca7372697777019d19b84211e37c38349ddc7308bb369f92f"
+  },
+  {
+    "asset": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "window_ms": [
+      400,
+      4400
+    ],
+    "tags": [
+      "jbl_training"
+    ],
+    "observation": "1.067 s shows the runner facing the camera outdoors with the 5K and training camp overlay.",
+    "timestamp_ms": 1067,
+    "sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5"
+  },
+  {
+    "asset": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "window_ms": [
+      31700,
+      35800
+    ],
+    "tags": [
+      "jbl_side_clip"
+    ],
+    "observation": "33.700 s shows the blue open-ear clip in a moving side-profile shot without the training overlay.",
+    "timestamp_ms": 33700,
+    "sha256": "091501a2a5173d7235facd65a23b7415700d96cecfc9ac07d485c5f61906bca5"
+  },
+  {
+    "asset": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "window_ms": [
+      0,
+      5200
+    ],
+    "tags": [
+      "group_chat_problem"
+    ],
+    "observation": "0.167 s shows the group-chat scheduling problem before the workflow prompt.",
+    "timestamp_ms": 167,
+    "sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669"
+  },
+  {
+    "asset": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "window_ms": [
+      6300,
+      11500
+    ],
+    "tags": [
+      "populated_schedule"
+    ],
+    "observation": "7.300 s shows the populated This week shift schedule.",
+    "timestamp_ms": 7300,
+    "sha256": "a92f1ba9e1a3db4ebc15e0053fc2cae7af5c3bc5e84a3b3cedd7a7efaa7ef669"
+  },
+  {
+    "asset": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "window_ms": null,
+    "tags": [
+      "festive_multipack"
+    ],
+    "observation": "5.040 s shows the Red Bull cans after the festive scene. The retailer message is in the associated caption.",
+    "timestamp_ms": 5040,
+    "sha256": "46610e58607f57a96862153b7f4da939d22b9127288c64ecdc7800546e414e4d"
+  },
+  {
+    "asset": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "window_ms": null,
+    "tags": [
+      "festive_multipack"
+    ],
+    "observation": "5.040 s shows the Red Bull cans after the festive scene. Weekend availability is in the associated caption.",
+    "timestamp_ms": 5040,
+    "sha256": "839b3cad17a961f1a5c10ff2384af13cab0d05c8695c50530e16f360e20b1690"
+  },
+  {
+    "asset": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "window_ms": [
+      0,
+      5200
+    ],
+    "tags": [
+      "samsung_cast_intro"
+    ],
+    "observation": "1.001 s shows Samsung presents over the cast on the couch.",
+    "timestamp_ms": 1001,
+    "sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da"
+  },
+  {
+    "asset": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "window_ms": [
+      7800,
+      12000
+    ],
+    "tags": [
+      "quick_share"
+    ],
+    "observation": "9.426 s shows a Fold8 screen labeled Quick Share.",
+    "timestamp_ms": 9426,
+    "sha256": "54c9fbf06c627531fa7a4b52a754c8ad416efc8b4ed2190eb8fdc20a3f2db9da"
+  },
+  {
+    "asset": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "window_ms": [
+      0,
+      3900
+    ],
+    "tags": [
+      "order_ahead"
+    ],
+    "observation": "3.300 s shows Order ahead in the app. The served window ends at 3.900 s before the selector.",
+    "timestamp_ms": 3300,
+    "sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23"
+  },
+  {
+    "asset": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "window_ms": [
+      0,
+      10005
+    ],
+    "tags": [
+      "order_ahead",
+      "pickup_selector"
+    ],
+    "observation": "6.233 s shows the pickup-time dropdown and its selectable times.",
+    "timestamp_ms": 6233,
+    "sha256": "08d02f11cb52ac9dce6da9fce9ba23812b932fb6633b96cbd634d91009188d23"
+  },
+  {
+    "asset": "media/stripe/get-paid-without-code-956203527035969.mp4",
+    "window_ms": [
+      20700,
+      24500
+    ],
+    "tags": [
+      "payment_links_title"
+    ],
+    "observation": "22.167 s shows the purple title card reading Start selling in minutes with payment links.",
+    "timestamp_ms": 22167,
+    "sha256": "4d89c7306b0ab1fcb8847b9d7f18fb6b16f530e39adfe587e215def6095a5378"
+  },
+  {
+    "asset": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "window_ms": [
+      21000,
+      25800
+    ],
+    "tags": [
+      "checkout_methods"
+    ],
+    "observation": "23.982 s shows a readable example checkout and the available payment methods.",
+    "timestamp_ms": 23982,
+    "sha256": "9ca1992e45a042047f27da99b46e4973bcd38536222882194b446ad2dce296df"
+  }
+]

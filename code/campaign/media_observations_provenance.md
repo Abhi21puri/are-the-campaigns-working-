@@ -1,0 +1,9 @@
+# Reviewed media observations
+
+The sibling media_observations.json contains 63 observations made during Phase 06 of development. The reviewed originals are 36 image entries and 27 video asset or window entries from the supplied dataset. Phase 07 reused these observations for creative recommendations without adding external assets.
+
+The review used still and frame sheets decoded locally with Pillow and PyAV. Two served windows of the JBL training master also received targeted frame inspection. The entry for each observation preserves the dataset-relative asset path, SHA-256 of the original asset, served window in milliseconds where available, the relevant timestamp and a description of the image or visible frame. A null window means an image or catalog asset observation. It does not assert a delivered video window.
+
+The runtime joins the reviewed asset to the delivery and checks its fingerprint and, where applicable, the cutoff-eligible playback windows. The creative gate applies the signed placement requirements separately. Observations describe visual evidence. They do not establish an audio claim or causal effect. The pinned cache and original assets are required for reproducible results. Pillow, PyAV and video review tools were used during development and are unnecessary at runtime.
+
+The final audit matched all 63 observations to 57 supplied assets, verified JPEG structure, and checked video timestamps and served-window bounds against MP4 container durations and cutoff-selected segment records. It found 135 scored clearance checks across 66 cases, with 69 passes and 66 source-supported failures. The audit checked identity and timing and reused the earlier visual descriptions. It did not repeat a frame-by-frame or audio review. A decision-critical missing or unmatched visual yields “visual not verified” and blocks the applicable placement until cleared.
